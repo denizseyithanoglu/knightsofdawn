@@ -1,6 +1,6 @@
 # Knights of Dawn — Worldbuilding Atlas
 
-**Status as of 23 November 2026: original website source export pending.** This repository does not yet contain the exact source code of the deployed ChatGPT Site.
+**Deployment status, 10 December 2026: restricted atlas version 26 verified.** This repository does not yet contain the exact source code of the deployed ChatGPT Site.
 
 - [Live Knights of Dawn ChatGPT Site](https://knights-of-dawn-deniz.dseyithan.chatgpt.site/)
 - [Updated canon and outstanding decisions](docs/CANON_AND_DECISIONS.md)
